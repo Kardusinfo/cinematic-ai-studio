@@ -1,0 +1,8 @@
+{
+  "name": "Cinematic AI Studio",
+  "description": "AI-powered movie manager with persona creator, scene generation, and prompt builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
