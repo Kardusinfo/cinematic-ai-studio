@@ -4,6 +4,25 @@
 
 AI-assisted video production and cinematic workflow studio.
 
+## Stack
+
+- **Runtime:** Node.js / TypeScript (`package.json`)
+
+## Structure
+
+- `app/`
+- `components/`
+- `hooks/`
+- `lib/`
+- `store/`
+
+## Local Setup
+
+```bash
+npm install
+npm run dev
+```
+
 ---
 
 Maintained by **[Kardusinfo](https://github.com/Kardusinfo)** · [kardusinfo.com](https://kardusinfo.com)
