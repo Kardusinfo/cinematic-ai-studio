@@ -1,20 +1,9 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Cinematic AI Studio
 
-# Run and deploy your AI Studio app
+![kardusinfo](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/kardusinfo.svg) ![ai-skills](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/ai-skills.svg) ![gemini](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/gemini.svg) ![antigravity](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/antigravity.svg)
 
-This contains everything you need to run your app locally.
+AI-assisted video production and cinematic workflow studio.
 
-View your app in AI Studio: https://ai.studio/apps/f868fb06-57c6-47fc-a06b-9f0d30e909c9
+---
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Maintained by **[Kardusinfo](https://github.com/Kardusinfo)** · [kardusinfo.com](https://kardusinfo.com)
