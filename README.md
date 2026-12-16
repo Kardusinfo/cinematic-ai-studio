@@ -6,7 +6,7 @@
 
 ![kardusinfo](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/kardusinfo.svg) ![production](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/production.svg) ![typescript](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/typescript.svg) ![nextjs](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/nextjs.svg) ![cicd](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/cicd.svg)
 
-AI-assisted video production and cinematic workflow studio.
+AI-assisted video production and cinematic workflow studio built by Kardusinfo.
 
 ## Features
 
