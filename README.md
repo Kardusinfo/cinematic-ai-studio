@@ -8,6 +8,11 @@
 
 AI-assisted video production and cinematic workflow studio.
 
+## Features
+
+- **Api (`app/api/`):** Core module and domain logic.
+- **Project (`app/project/`):** Core module and domain logic.
+
 ## Stack
 
 <p align="center">
