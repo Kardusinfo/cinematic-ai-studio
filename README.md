@@ -1,6 +1,10 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/header.svg?v=4" alt="Kardusinfo" width="100%" />
+</p>
+
 # Cinematic AI Studio
 
-![kardusinfo](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/kardusinfo.svg) ![ai-skills](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/ai-skills.svg) ![gemini](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/gemini.svg) ![antigravity](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/antigravity.svg)
+![kardusinfo](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/kardusinfo.svg) ![production](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/production.svg) ![typescript](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/typescript.svg) ![nextjs](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/nextjs.svg) ![cicd](https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/badges/cicd.svg)
 
 AI-assisted video production and cinematic workflow studio.
 
@@ -21,6 +25,13 @@ AI-assisted video production and cinematic workflow studio.
 ```bash
 npm install
 npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+npm run start
 ```
 
 ---
